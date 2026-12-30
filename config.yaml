@@ -1,0 +1,6 @@
+# Study settings
+ticker: "MSFT"
+start_date: "2021-01-01"
+end_date_exclusive: "2026-01-01"
+
+random_seed: 123
