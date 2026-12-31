@@ -1,0 +1,9 @@
+MSFT_2021-01-01_2026-01-01.csv:
+  source: Yahoo Finance via yfinance
+  yfinance_version: 1.9.0
+  ticker: MSFT
+  extracted: 2026-12-30 22:15
+  first_date: '2021-01-04'
+  last_date: '2025-12-31'
+  rows: 1255
+  price_field: Close, adjusted for splits and dividends (auto_adjust=True)
